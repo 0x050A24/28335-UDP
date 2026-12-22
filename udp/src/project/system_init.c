@@ -38,11 +38,11 @@ common_status_t system_init(void)
     board_init();
 
     /* 4. Initialize MCU peripheral drivers. */
-    status = spi_init();
-    if (status != COMMON_STATUS_OK)
-    {
-        return status;
-    }
+    //status = spi_init();
+    //if (status != COMMON_STATUS_OK)
+    //{
+    //    return status;
+    //}
 
     status = epwm1_init();
     if (status != COMMON_STATUS_OK)
@@ -50,18 +50,18 @@ common_status_t system_init(void)
         return status;
     }
 
-    status = adc_init();
-    if (status != COMMON_STATUS_OK)
-    {
-        return status;
-    }
+    //status = adc_init();
+    //if (status != COMMON_STATUS_OK)
+    //{
+    //    return status;
+    //}
 
     /* 5. Initialize external Ethernet controller. */
-    status = w5500_init();
-    if (status != COMMON_STATUS_OK)
-    {
-        return status;
-    }
+    //status = w5500_init();
+    //if (status != COMMON_STATUS_OK)
+    //{
+    //    return status;
+   // }
 
     /*
      * 6. Start ePWM only after all related peripherals are configured.
