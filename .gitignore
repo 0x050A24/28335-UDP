@@ -1,0 +1,67 @@
+# CCS build output
+Debug/
+Release/
+third_party/
+Compiler Includes/
+Generated Binaries/
+
+# Compiler output
+*.obj
+*.out
+*.map
+*.lst
+*.asm
+*.pp
+*.d
+
+# Debug files
+*.ccxml
+*.launch
+
+# OS files
+Thumbs.db
+.DS_Store
+.codex/skills/ti-ccstudio-check-bp-compatibility/SKILL.md
+.codex/skills/ti-ccstudio-clang-code-coverage/scripts/patch_coverage_report.js
+.codex/skills/ti-ccstudio-clang-code-coverage/scripts/remove_coverage_options.js
+.codex/skills/ti-ccstudio-clang-code-coverage/scripts/write_cnt.js
+.codex/skills/ti-ccstudio-clang-code-coverage/SKILL.md
+.codex/skills/ti-ccstudio-migrate-to-ti/agents/area-porter.md
+.codex/skills/ti-ccstudio-migrate-to-ti/agents/area-regenerator.md
+.codex/skills/ti-ccstudio-migrate-to-ti/agents/build-verifier.md
+.codex/skills/ti-ccstudio-migrate-to-ti/agents/devicetree-configurator.md
+.codex/skills/ti-ccstudio-migrate-to-ti/agents/migration-planner.md
+.codex/skills/ti-ccstudio-migrate-to-ti/agents/project-initializer-zephyr.md
+.codex/skills/ti-ccstudio-migrate-to-ti/agents/project-initializer.md
+.codex/skills/ti-ccstudio-migrate-to-ti/agents/source-analyzer.md
+.codex/skills/ti-ccstudio-migrate-to-ti/agents/sysconfig-configurator.md
+.codex/skills/ti-ccstudio-migrate-to-ti/agents/target-resolver.md
+.codex/skills/ti-ccstudio-migrate-to-ti/SKILL.md
+.codex/skills/ti-ccstudio-read-schematic/scripts/formats/altium.cjs
+.codex/skills/ti-ccstudio-read-schematic/scripts/formats/eagle.cjs
+.codex/skills/ti-ccstudio-read-schematic/scripts/formats/odb.cjs
+.codex/skills/ti-ccstudio-read-schematic/scripts/formats/orcad.cjs
+.codex/skills/ti-ccstudio-read-schematic/scripts/formats/pdf.cjs
+.codex/skills/ti-ccstudio-read-schematic/scripts/lib/detect.cjs
+.codex/skills/ti-ccstudio-read-schematic/scripts/lib/input.cjs
+.codex/skills/ti-ccstudio-read-schematic/scripts/lib/model.cjs
+.codex/skills/ti-ccstudio-read-schematic/scripts/lib/ole2.cjs
+.codex/skills/ti-ccstudio-read-schematic/scripts/lib/query.cjs
+.codex/skills/ti-ccstudio-read-schematic/scripts/lib/render.cjs
+.codex/skills/ti-ccstudio-read-schematic/scripts/lib/zip.cjs
+.codex/skills/ti-ccstudio-read-schematic/scripts/schematic.cjs
+.codex/skills/ti-ccstudio-read-schematic/SKILL.md
+.codex/skills/ti-ccstudio-test-migration/agents/instrument-integrator.md
+.codex/skills/ti-ccstudio-test-migration/agents/instrument-profiler.md
+.codex/skills/ti-ccstudio-test-migration/agents/test-executor.md
+.codex/skills/ti-ccstudio-test-migration/agents/test-framework-generator.md
+.codex/skills/ti-ccstudio-test-migration/agents/test-planner.md
+.codex/skills/ti-ccstudio-test-migration/known-instruments/digilent-analog-discovery-3.md
+.codex/skills/ti-ccstudio-test-migration/rules/instrument-rules.md
+.codex/skills/ti-ccstudio-test-migration/SKILL.md
+.codex/skills/ti-ccstudio-use-specific-board/SKILL.md
+.codex/config.toml
+.theia/launch.json
+.ccs-temp/.ccs-ai-servers
+udp/src/bsp/board_config/board_init.c
+AGENTS.md
